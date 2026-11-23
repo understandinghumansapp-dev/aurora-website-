@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurora OS — Interactive Investor & Partner Pitch Deck (2026)</title>
+<style>
+  :root {
+    --bg-deep: #05020c;
+    --bg-card: rgba(13, 6, 28, 0.88);
+    --green: #00ff88;
+    --cyan: #00f0ff;
+    --purple: #c084fc;
+    --amber: #f59e0b;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --border: rgba(168, 85, 247, 0.35);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: radial-gradient(circle at 20% 20%, #13092b 0%, #05020c 70%);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 28px;
+    background: rgba(5, 2, 12, 0.9);
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 50;
+  }
+  .brand { font-weight: 900; font-size: 1.2rem; letter-spacing: 0.5px; color: #fff; text-decoration: none; }
+  .brand span { background: linear-gradient(135deg, var(--green), var(--cyan), var(--purple)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+  .controls { display: flex; align-items: center; gap: 10px; }
+  .btn {
+    background: rgba(255,255,255,0.07);
+    color: var(--text);
+    border: 1px solid var(--border);
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+  .btn:hover { border-color: var(--green); box-shadow: 0 0 14px rgba(0,255,136,0.3); }
+  .btn-primary { background: linear-gradient(135deg, var(--green), var(--cyan)); color: #041014; border: none; }
+  .deck-stage {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px 20px;
+  }
+  .slide {
+    display: none;
+    width: 100%;
+    max-width: 1120px;
+    min-height: 580px;
+    background: var(--bg-card);
+    border: 1.5px solid var(--border);
+    border-radius: 24px;
+    padding: 44px 48px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.75), 0 0 40px rgba(0, 255, 136, 0.08);
+    animation: fadeIn 0.28s ease;
+  }
+  .slide.active { display: flex; flex-direction: column; justify-content: space-between; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  .slide-tag {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: var(--green);
+    background: rgba(0, 255, 136, 0.12);
+    border: 1px solid rgba(0, 255, 136, 0.4);
+    padding: 5px 14px;
+    border-radius: 999px;
+    margin-bottom: 16px;
+  }
+  h1 { font-size: 2.75rem; font-weight: 900; line-height: 1.15; margin-bottom: 16px; }
+  h2 { font-size: 2.1rem; font-weight: 800; line-height: 1.2; margin-bottom: 14px; }
+  .lead { font-size: 1.15rem; color: #cbd5e1; line-height: 1.65; margin-bottom: 24px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 18px; margin-top: 12px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; margin-top: 12px; }
+  .card {
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(192, 132, 252, 0.28);
+    border-radius: 16px;
+    padding: 20px;
+  }
+  .card h3 { font-size: 1.08rem; color: var(--cyan); margin-bottom: 8px; }
+  .card p, .card li { font-size: 0.94rem; color: #cbd5e1; line-height: 1.55; }
+  .card ul { padding-left: 18px; }
+  .stat-num { font-size: 2.3rem; font-weight: 900; color: var(--green); line-height: 1.1; margin-bottom: 6px; }
+  .slide-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 16px;
+    margin-top: 28px;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .dots { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; padding: 0 20px 20px; }
+  .dot {
+    width: 28px; height: 8px; border-radius: 99px; background: rgba(255,255,255,0.16);
+    border: none; cursor: pointer; transition: all 0.2s;
+  }
+  .dot.active { background: var(--green); width: 44px; box-shadow: 0 0 10px var(--green); }
+  @media print {
+    header, .dots { display: none; }
+    .slide { display: flex !important; page-break-after: always; margin-bottom: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="brand">◈ <span>AURORA OS · PITCH DECK 2026</span></a>
+  <div class="controls">
+    <a href="https://www.understandinghumans.app" target="_blank" rel="noopener noreferrer" class="btn">🌱 UH™ Website ↗</a>
+    <button class="btn" onclick="prevSlide()">← Prev</button>
+    <span id="slide-counter" style="font-weight:800; font-size:0.9rem; min-width:64px; text-align:center;">1 / 12</span>
+    <button class="btn btn-primary" onclick="nextSlide()">Next →</button>
+    <button class="btn" onclick="window.print()">🖨️ Print / PDF</button>
+  </div>
+</header>
+
+<main class="deck-stage">
+  <!-- SLIDE 1 -->
+  <section class="slide active">
+    <div>
+      <span class="slide-tag">Slide 1 · Vision & Overview</span>
+      <h1>◈ AURORA OS<br><span style="color:var(--green);">Technology That Adapts to You, Not the Other Way Around.</span></h1>
+      <p class="lead">
+        An autonomous, local-first operating system powered by <b>Aurora (The Mother)</b> and <b>52 Level-5 Specialist Autonomous Assistants (32 Core + 20 Extended AAs)</b>. Built with dignity for everyone without labels across Desktop (<code>/</code>), Web (<code>/chat</code>), and Mobile (<code>/mobile</code>).
+      </p>
+      <div class="grid-3">
+        <div class="card"><div class="stat-num">52 L5 AAs</div><p>32 Core + 20 Extended specialist agents collaborating through one unified chatbox with collapsible work logs.</p></div>
+        <div class="card"><div class="stat-num">3 Surfaces</div><p>100% feature parity across Desktop OS, Web Studio, and Mobile Companion with LAN/Tunnel Sync.</p></div>
+        <div class="card"><div class="stat-num">100% Local</div><p>Zero cloud surveillance, dual-tier immutable backup vault, and ClearPlus accessibility.</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Founder: Kristina P. Green · Mohawk Territory, Ontario, Canada</span><span>www.aurora-system.ca</span></div>
+  </section>
+
+  <!-- SLIDE 2 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 2 · The Problem</span>
+      <h2>🚨 Why Modern Computing Fails Real People</h2>
+      <p class="lead">Today's operating systems and AI chatbots force humans to adapt to machines instead of machines adapting to humans.</p>
+      <div class="grid-2">
+        <div class="card"><h3>1. App & Window Overload</h3><p>Users drown in fragmented apps, terminals, dashboards, and browser tabs that clutter the screen and never coordinate.</p></div>
+        <div class="card"><h3>2. Chatbots Only Talk — They Don't Fix</h3><p>Standard AI bots paste walls of instructions instead of confirming intent, walking you through step-by-step, or doing the task for you.</p></div>
+        <div class="card"><h3>3. Hostile to Neurodivergent Minds</h3><p>Complex menus, blank-box paralysis, and voice bots that cut users off mid-sentence exclude millions of thinkers.</p></div>
+        <div class="card"><h3>4. Surveillance Capitalism by Default</h3><p>Big Tech OS assistants stream personal voice, files, and habits to remote servers without user sovereignty.</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>The Problem</span></div>
+  </section>
+
+  <!-- SLIDE 3 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 3 · The Solution</span>
+      <h2>✨ One Unified Chatbox. 52 Specialist Agents (32 Core + 20 Extended). Real Execution.</h2>
+      <p class="lead">Aurora OS replaces fragmented interfaces with a single intelligent command stream shared across Desktop, Web, and Mobile.</p>
+      <div class="grid-3">
+        <div class="card"><h3>💬 Single Unified Chatbox</h3><p>Aurora and all 52 AAs (32 Core + 20 Extended) communicate in one clean thread. No jumping between 10 separate windows.</p></div>
+        <div class="card"><h3>🎯 Confirm First + Multi-Choice</h3><p>Before running any task, AAs confirm what's expected and offer clickable multiple-choice options so the user is always in control.</p></div>
+        <div class="card"><h3>📦 Collapsible Work Traces</h3><p>AAs execute real repairs, code, and syncs inside collapsible <code>&lt;details&gt;</code> boxes, then explain what happened in plain English.</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>The Solution</span></div>
+  </section>
+
+  <!-- SLIDE 4 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 4 · The 52 L5 Specialist Fleet (32 Core + 20 Extended)</span>
+      <h2>🧠 Meet Aurora &amp; Her 52 Autonomous Specialists</h2>
+      <p class="lead">When you ask Aurora for help, she delegates to the exact right specialists and verifies their work before reporting back:</p>
+      <div class="grid-3">
+        <div class="card"><h3>👑 Aurora (Central Brain)</h3><p>Intent analysis, multi-agent orchestration, empathy, and tri-surface parity verification.</p></div>
+        <div class="card"><h3>💻 Devon &amp; 🔨 Marcus</h3><p><b>Devon (CodeSense):</b> Full-stack code, AST repair &amp; self-healing (400-line modular cap).<br><b>Marcus (BuilderBob):</b> App scaffolding &amp; automation.</p></div>
+        <div class="card"><h3>🎯 Knox &amp; 🛡️ Sam</h3><p><b>Knox (PenTest):</b> Defensive security &amp; authorized pen-testing lab.<br><b>Sam (SecuritySam):</b> Zero-trust hardening &amp; immutable vault.</p></div>
+        <div class="card"><h3>✨ Vesper &amp; 🧭 Athena</h3><p>HCI ergonomics, ThinkTank 3-Wave feasibility math, cross-device mesh pairing, and shared conversation memory.</p></div>
+        <div class="card"><h3>🎵 Leo &amp; 🌈 Clara / 👁️ Iris</h3><p><b>Leo (MixFlix):</b> Audio/video mastering &amp; YouTube Lyrics.<br><b>Clara &amp; Iris:</b> ClearPlus accessibility &amp; screen vision.</p></div>
+        <div class="card"><h3>📐 Euler, Curie, Lexi &amp; 40+ More</h3><p>Mathematics, science, L5 Teacher Academy, 40+ languages, and ClearPlus extended &amp; system daemon specialists.</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>52 Specialist AAs (32 Core + 20 Extended)</span></div>
+  </section>
+
+  <!-- SLIDE 5 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 5 · Zero-Clutter File Architecture</span>
+      <h2>📁 The 8-File Unified Quick Launcher Bar</h2>
+      <p class="lead">Every major workspace tool opens as a clean, scrollable modal file on demand — never permanently taking over the screen:</p>
+      <div class="grid-2">
+        <div class="card">
+          <ul>
+            <li><b>⚡ Start_Task.run</b> — Interactive task intake with multiple-choice chips & autonomous delegation</li>
+            <li><b>📞 Live_Call.talk</b> — Multi-voice roundtable call with Aurora &amp; all 52 AAs (32 Core + 20 Extended)</li>
+            <li><b>🎬 YouTube_Lyrics.app</b> — Built-in Browser, YouTube Player & Live Synced Lyrics (<code>LRCLIB</code>)</li>
+            <li><b>💻 Terminal.sh</b> — Safe system & developer console (<code>status</code>, <code>doctor</code>, <code>sync</code>, <code>pytest</code>)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <ul>
+            <li><b>📲 Device_Link.sync</b> — Link Phone & Desktop for remote control and shared chat history</li>
+            <li><b>🎯 PenTesting.sec</b> — Knox Defensive Security & Authorized Pen-Testing Suite</li>
+            <li><b>🎓 L5_Academy.edu</b> — Interactive AI & Coding Teacher Academy</li>
+            <li><b>📁 Apps_Folder.dir</b> — 20+ on-demand micro-apps and productivity utilities</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>8-File Unified Workspace</span></div>
+  </section>
+
+  <!-- SLIDE 6 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 6 · Human-Paced Voice AI</span>
+      <h2>📞 Live Call (<code>📞 Live_Call.talk</code>): Voice AI That Truly Listens</h2>
+      <p class="lead">Standard voice bots interrupt users mid-thought. Aurora's Live Call engine is engineered for real human conversation:</p>
+      <div class="grid-2">
+        <div class="card"><h3>⏱️ Smart End-of-Turn Detection</h3><p>Recognizes mid-thought connectors (<i>"and..."</i>, <i>"um..."</i>, <i>"let me think"</i>) and waits <b>2.8 seconds</b>, while responding in <b>0.95s</b> when a sentence is complete.</p></div>
+        <div class="card"><h3>🛑 Instant Barge-In & Hold Mode</h3><p>Interrupt any AA mid-sentence in <b>&lt;50ms</b>. Say <i>"hold on"</i> or <i>"wait"</i> for a 60-second quiet pause while you work.</p></div>
+        <div class="card"><h3>🤝 Step-by-Step Coaching + Check-Ins</h3><p>Walks through tasks one step at a time, pauses for you, and gently checks in after 18 seconds of silence.</p></div>
+        <div class="card"><h3>🎭 Multi-Voice AA Banter</h3><p>Aurora, Devon, Knox, Sam, and Clara speak with distinct Web Speech voice profiles and collaborate live on the call.</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>Breakthrough Voice UX</span></div>
+  </section>
+
+  <!-- SLIDE 7 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 7 · Media & Browser Studio</span>
+      <h2>🎬 Built-In Browser, YouTube & Live Synced Lyrics</h2>
+      <p class="lead">Ask <i>"Aurora, play Lose Yourself on YouTube with lyrics"</i> in the chatbox or open <code>🎬 YouTube_Lyrics.app</code>:</p>
+      <div class="grid-3">
+        <div class="card"><h3>📺 Native YouTube Search & Embed</h3><p>Searches YouTube and launches an ad-light player directly inside the chat card or split-screen studio modal.</p></div>
+        <div class="card"><h3>🎤 Live Synced Lyrics (LRCLIB)</h3><p>Automatically fetches timestamped <code>[mm:ss.xx]</code> synced lyrics + plain-text lyrics with one-click copy and export.</p></div>
+        <div class="card"><h3>🌐 Built-In Web Research Browser</h3><p>Fetches, summarizes, and renders web pages safely inside Aurora without leaving your conversation.</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>Media & Browser Studio</span></div>
+  </section>
+
+  <!-- SLIDE 8 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 8 · Cross-Device Mesh</span>
+      <h2>📲 Phone ↔ Desktop Link (<code>📲 Device_Link.sync</code>)</h2>
+      <p class="lead">Your Aurora is one continuous intelligence across every screen you own.</p>
+      <div class="grid-2">
+        <div class="card"><h3>🔄 Continuous Conversation Memory</h3><p>Every chat message, collapsible AA work trace, and active task syncs automatically via <code>/api/chat/history</code> across Desktop, Web, and Mobile.</p></div>
+        <div class="card"><h3>📱 Control Desktop from Your Phone</h3><p>Pair your phone via QR code / LAN IP or tunnel URL to trigger desktop diagnostics, media playback, or code repairs remotely.</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>Cross-Device Continuity</span></div>
+  </section>
+
+  <!-- SLIDE 9 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 9 · ClearPlus™ 7 Canonical Pillars / 8 Stackable Clara Modes &amp; Multi-App Engine</span>
+      <h2>♿ ClearPlus™: 7 Canonical Accessibility Pillars (8 Clara Modes) Wired Into Every App</h2>
+      <p class="lead">Every AI app in our portfolio (<b>Aurora OS</b>, <b>Understanding Humans™</b>, <b>Understanding Relationships™</b>, <b>Kindred Connect</b> &amp; future apps) ships with all 7 ClearPlus™ canonical pillars (8 stackable Clara UI modes including <b>ClearStep</b>):</p>
+      <div class="grid-3">
+        <div class="card"><h3>👁️ 1. ClearSite &amp; 🌈 2. ClearSay</h3><p><b>ClearSite:</b> Blind/low-vision screen narration, 8 camera channels &amp; voice control.<br><b>ClearSay:</b> Non-speaking AAC symbol boards, TTS &amp; 8–12 word plain language.</p></div>
+        <div class="card"><h3>🤟 3. ClearSign &amp; 🧓 4. ClearCare</h3><p><b>ClearSign:</b> Deaf/HoH 1-tap no-voice crisis routes (Text 988, ASL VRS, 711 TTY).<br><b>ClearCare:</b> Elderly 1-tap button reassurance, Scam Shield &amp; live visual sliders.</p></div>
+        <div class="card"><h3>👀 5. ClearGaze, 🫧 6. ClearTouch &amp; 🧠 7. ClearFocus</h3><p><b>ClearGaze:</b> Paralysis eye-tracking dwell-to-click &amp; single-switch.<br><b>ClearTouch:</b> Progressive 3-tap sensory dimmer.<br><b>ClearFocus:</b> Dyslexia/ADHD reading ruler &amp; 1-step anchor (+ <b>ClearStep</b>).</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>ClearPlus™ 7-Agent Multi-App Architecture</span></div>
+  </section>
+
+  <!-- SLIDE 10 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 10 · Engineering Moat</span>
+      <h2>🛡️ 400-Line Modular Codebase & Dual-Tier Immutable Vault</h2>
+      <p class="lead">Aurora OS is architected to never degrade into unmaintainable spaghetti code:</p>
+      <div class="grid-3">
+        <div class="card"><div class="stat-num">&le; 400 Lines</div><p>Strict modular file cap across all Python blueprints, core engines, and JS modules for surgical AI self-repair.</p></div>
+        <div class="card"><div class="stat-num">Dual-Tier</div><p>Primary + Secondary immutable backup vault with automated snapshot verification before any file mutation.</p></div>
+        <div class="card"><div class="stat-num">24/7 Watchdog</div><p>Automated systemd health daemon monitoring port <code>5051</code>, SQLite WAL state, and blueprint responsiveness.</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>Technical Moat</span></div>
+  </section>
+
+  <!-- SLIDE 11 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 11 · Business Model</span>
+      <h2>📈 Multi-Tier Licensing & Indigenous Tech Sovereignty</h2>
+      <div class="grid-2">
+        <div class="card"><h3>1. Consumer & Creator Pro</h3><p><b>Freemium Core + $12/mo Pro:</b> Full 52-AA fleet (32 Core + 20 Extended), cross-device tunnel sync, and L5 Academy curriculum.</p></div>
+        <div class="card"><h3>2. Enterprise & Indie Workstation</h3><p><b>$49–$199/mo per seat:</b> Self-hosted local-first dev/ops, Knox defensive security suite, and immutable vault.</p></div>
+        <div class="card"><h3>3. Assistive Tech & Education</h3><p><b>Institutional Site Licenses:</b> ClearPlus accessibility + L5 Academy for schools and community centers.</p></div>
+        <div class="card"><h3>4. Indigenous Data Sovereignty</h3><p>100% Mohawk-owned platform enabling First Nations & community organizations to run AI locally on their own hardware.</p></div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS Pitch Deck</span><span>Business & Licensing Model</span></div>
+  </section>
+
+  <!-- SLIDE 12 -->
+  <section class="slide">
+    <div>
+      <span class="slide-tag">Slide 12 · Traction & The Ask</span>
+      <h2>🚀 Live Today. Ready to Scale.</h2>
+      <p class="lead">Aurora OS is not a wireframe — it is a running, verified multi-agent operating system live on Desktop, Web, and Mobile.</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>✅ Verified & Live Today</h3>
+          <ul>
+            <li>Single Unified Chatbox + 52 L5 Specialist AAs (32 Core + 20 Extended)</li>
+            <li>Live Multi-Voice Roundtable Call with Smart Turn Detection</li>
+            <li>YouTube + Synced Lyrics Studio & Built-in Browser</li>
+            <li>Phone ↔ Desktop Mesh Sync & 8-File Unified Launcher</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>🤝 Partner & Funding Ask</h3>
+          <p>Seeking <b>strategic hardware/cloud partners, non-dilutive Indigenous & R&D grants (NRC IRAP, AEP, FedDev), and seed partners</b> to package one-click installers across Windows, macOS, Linux, iOS, and Android alongside <b>Understanding Humans™</b>.</p>
+          <p style="margin-top:10px; color:var(--green); font-weight:700;">Contact: Kristina Green · kristinapgreen@gmail.com</p>
+        </div>
+      </div>
+    </div>
+    <div class="slide-footer"><span>Aurora OS · www.aurora-system.ca</span><span>Thank You</span></div>
+  </section>
+</main>
+
+<div class="dots" id="dots-bar"></div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  const counter = document.getElementById('slide-counter');
+  const dotsBar = document.getElementById('dots-bar');
+  let current = 0;
+
+  function renderDots() {
+    dotsBar.innerHTML = '';
+    slides.forEach((_, i) => {
+      const btn = document.createElement('button');
+      btn.className = 'dot' + (i === current ? ' active' : '');
+      btn.title = 'Slide ' + (i + 1);
+      btn.onclick = () => showSlide(i);
+      dotsBar.appendChild(btn);
+    });
+  }
+  function showSlide(idx) {
+    current = (idx + slides.length) % slides.length;
+    slides.forEach((s, i) => s.classList.toggle('active', i === current));
+    counter.textContent = (current + 1) + ' / ' + slides.length;
+    renderDots();
+  }
+  function nextSlide() { showSlide(current + 1); }
+  function prevSlide() { showSlide(current - 1); }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight' || e.key === 'PageDown' || e.key === ' ') { e.preventDefault(); nextSlide(); }
+    if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); prevSlide(); }
+  });
+  renderDots();
+</script>
+</body>
+</html>
