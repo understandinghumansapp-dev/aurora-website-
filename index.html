@@ -3,381 +3,300 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aurora OS — Intelligent Autonomous Operating System for Everyone</title>
-<meta name="description" content="Aurora OS is an intelligent, autonomous operating system built for everyone without labels. Featuring 52 specialist AI agents (32 Core + 20 Extended), ThinkTank Mode, Clara's 7-pillar / 8-mode ClearPlus accessibility &amp; B2B SDK suite, and 100% local privacy.">
-<meta property="og:title" content="Aurora OS — The Operating System That Builds and Cares for You">
-<meta property="og:description" content="52 Autonomous Specialist Agents (32 Core + 20 Extended) &amp; ThinkTank Mode. Clara (🌈) ClearPlus 7-Pillar / 8-Mode Accessibility Suite &amp; B2B SDK. Privacy-first, local intelligence made for everyone without labels.">
+<title>Aurora OS — Intelligent Autonomous Operating System &amp; Creative Companion</title>
+<meta name="description" content="Aurora OS is a private, local-first companion operating system with 52 autonomous specialist agents, 3-Wave ThinkTank collaboration, the Aurora Unified 3D &amp; Creative Studio, built-in everyday companion apps, and Clara's 7-mode ClearPlus accessibility suite.">
+<meta property="og:title" content="Aurora OS — The Operating System That Builds, Thinks, and Cares With You">
+<meta property="og:description" content="52 Autonomous Specialists, 3-Wave ThinkTank Mode, Aurora Unified 3D &amp; Creative Studio, 99 Living Cognitive Systems, Everyday Companion Apps, and Clara's 7-Mode ClearPlus Accessibility Suite.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.aurora-system.ca">
 <link rel="canonical" href="https://www.aurora-system.ca">
 <link rel="stylesheet" href="aurora_site.css">
+<style>
+  a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #00f0ff; outline-offset: 3px; }
+  .nav-links { flex-wrap: wrap; gap: 18px; }
+  .nav-links a, .footer-links a, .btn-cta, .btn-outline { min-height: 44px; display: inline-flex; align-items: center; }
+  @media (max-width: 760px) { .nav-container { flex-wrap: wrap; gap: 12px; } .spotlight-badge { position: static; display: inline-block; margin-bottom: 12px; } }
+</style>
 </head>
 <body>
 
-<!-- Northern Lights Glowing Background Canvas -->
-<div class="aurora-bg">
+<div class="aurora-bg" aria-hidden="true">
   <div class="stars-layer"></div>
   <div class="aurora-ribbon ribbon-1"></div>
   <div class="aurora-ribbon ribbon-2"></div>
   <div class="aurora-ribbon ribbon-3"></div>
 </div>
 
-<!-- Header Navigation -->
 <header>
   <div class="nav-container">
     <a href="index.html" class="brand-logo">
-      <span class="logo-icon">◈</span>
+      <span class="logo-icon" aria-hidden="true">◈</span>
       <span class="brand-name">AURORA OS</span>
     </a>
-    <ul class="nav-links">
-      <li><a href="index.html" class="active">Home</a></li>
-      <li><a href="about.html">What Is Aurora?</a></li>
-      <li><a href="clearplus.html">ClearPlus (7 Agents &amp; SDK)</a></li>
-      <li><a href="understanding-humans.html">Understanding Humans</a></li>
-      <li><a href="#signup" class="btn-cta">Get Early Access</a></li>
-    </ul>
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">What Is Aurora?</a></li>
+        <li><a href="clearplus.html">ClearPlus (7 Modes)</a></li>
+        <li><a href="understanding-humans.html">Understanding Humans</a></li>
+        <li><a href="#signup" class="btn-cta">Get Early Access</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
 <main>
-  <!-- Hero Section -->
   <section class="hero">
     <div class="hero-pill">
-      <span>✨</span> The Autonomous Operating System Built for Everyone Without Labels
+      <span aria-hidden="true">✨</span> The Private, Local-First Operating System Built for Everyone
     </div>
     <h1>
-      Technology That <span class="glow-green">Adapts to You</span>,<br>
-      Not the <span class="glow-purple">Other Way Around</span>.
+      Technology That <span class="glow-green">Creates With You</span>,<br>
+      Thinks Alongside You, and <span class="glow-purple">Belongs to You</span>.
     </h1>
     <p class="lead">
-      Aurora OS is a companion operating system where you chat directly with Aurora in one unified chatbox while she delegates to 52 autonomous specialist agents (32 Core + 20 Extended), ThinkTank Mode, and <b>Clara (🌈) with her 7 Canonical Pillars / 8 Stackable ClearPlus Accessibility Modes</b> on your device. Zero cloud surveillance, zero patronizing interfaces, and zero code required. Made with dignity for non-speaking communicators, Deaf &amp; blind users, older adults, paralyzed eye-gaze users, neurodivergent minds, and creators alike.
+      Aurora OS is a living companion operating system that runs privately on your own device. Talk to Aurora in one plain-English conversation while she coordinates <b>52 autonomous specialist agents</b>, <b>3-Wave ThinkTank roundtables</b>, the <b>Aurora Unified 3D &amp; Creative Studio</b>, a full suite of everyday companion tools, and <b>Clara's 7 stackable ClearPlus accessibility modes</b> — with zero cloud surveillance and zero technical setup required.
     </p>
     <div class="hero-buttons">
       <a href="#signup" class="btn-cta">Join Early Access Waitlist</a>
-      <a href="clearplus.html" class="btn-outline">Explore the 7 ClearPlus Agents &amp; SDK →</a>
-      <a href="understanding-humans.html" class="btn-outline">Visit Understanding Humans</a>
+      <a href="#studio" class="btn-outline">Explore the Unified Studio ↓</a>
+      <a href="clearplus.html" class="btn-outline">Explore ClearPlus (7 Modes) →</a>
+    </div>
+  </section>
+
+  <!-- Unified Studio Section -->
+  <section id="studio" class="section-card">
+    <h2 class="section-title">🎬 Aurora Unified Studio — Create Worlds, Apps, Art &amp; Games in One Place</h2>
+    <p class="section-subtitle">
+      Tell Aurora what you picture — or build hands-on inside an all-in-one creative studio with split-screen views, interactive guided walkthroughs, and your specialist team right beside you.
+    </p>
+    <div class="grid-3">
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🛋️</span>
+        <h3>3D Rooms, Characters &amp; Interactive Worlds</h3>
+        <p>Design multi-room 3D spaces with an expanded catalog across 25 categories, customize characters and poses, snap furniture to floors or walls, rotate and resize objects cleanly, and publish finished scenes straight into your apps.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🏛️</span>
+        <h3>Live 3D Asset Lookup &amp; AI 3D Sculpting</h3>
+        <p>Send any catalog object to the Researcher &amp; Designer team to look up real artist-modeled 3D assets or sculpt custom multi-part 3D models automatically — complete with realistic materials, fabrics, woods, metals, and live hover previews.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🎨</span>
+        <h3>Paint, Sprites, Textures &amp; Brand Styling</h3>
+        <p>Partner with your Graphic &amp; Brand Designer to create custom wall art, wallpaper murals, consistent color palettes, room themes, icons, and visual assets that stay cohesive across every room and page.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🎵</span>
+        <h3>Music, Sound Effects &amp; Audio Mastering</h3>
+        <p>Compose ambient soundscapes, voice clarity enhancements, balanced audio mastering, and interactive sound feedback for creative apps, calming modes, and games.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🎮</span>
+        <h3>Game Studio, Web Preview &amp; Launch QA</h3>
+        <p>Move seamlessly between 3D design, playable arcade and skill-game creation, live website previews (mobile and desktop views), architectural blueprints, and pre-launch quality checks in split-screen mode.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🤖</span>
+        <h3>Built-In Specialist Chat &amp; Fix Spelling</h3>
+        <p>Chat directly with Animator, Brand &amp; Graphic Designer, Architect, Photographer, UX Designer, Researcher, Marketing, or Auto-route — with quick one-tap actions, ThinkTank mode, and one-click typo correction.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Living Intelligence & Everyday Companion Suite -->
+  <section class="section-card purple-theme">
+    <h2 class="section-title">🧠 Living Local Intelligence &amp; Everyday Companion Suite</h2>
+    <p class="section-subtitle">
+      Aurora is designed like a real, thoughtful partner — not a stateless chat window that forgets everything when you close a tab.
+    </p>
+    <div class="grid-3">
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🌱</span>
+        <h3>99 Living Cognitive Systems</h3>
+        <p>Aurora combines persistent personal memory, resting awareness between sessions, goal continuity, and pattern recognition so she remembers your preferences, projects, and life rhythms over time.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🛡️</span>
+        <h3>Honest Calibration &amp; Self-Healing</h3>
+        <p>Instead of guessing or bluffing, Aurora checks her own confidence before answering, catches silent issues early, and continuously repairs and verifies her own workspace health behind the scenes.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">📓</span>
+        <h3>Everyday Life &amp; Focus Apps Built In</h3>
+        <p>Includes Calendar, To-Do &amp; Reminders, Notes, Voice Notes, Private Journal, Whiteboard, Media Center, Weather, System Health Monitor, and the ND Command Center — all ready inside Aurora.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🔐</span>
+        <h3>Encrypted Personal Vault &amp; Privacy</h3>
+        <p>Your documents, health reflections, family plans, and personal files live on your own machine with built-in local encryption, vault locking, and zero third-party ad tracking.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🤝</span>
+        <h3>3-Wave ThinkTank Roundtables</h3>
+        <p>When a decision matters, Aurora convenes multiple specialists to debate angles, surface blind spots, review feasibility, and hand you one clear, honest recommendation.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">📱</span>
+        <h3>Desktop &amp; Mobile Companion Sync</h3>
+        <p>Sync seamlessly between your local Aurora desktop hub and mobile companion experience so tasks, notes, creations, and reminders stay right where you need them.</p>
+      </div>
     </div>
   </section>
 
   <!-- Spotlight: Understanding Humans App -->
   <section class="spotlight-app">
-    <div class="spotlight-badge">Live Reference App for All 7 ClearPlus Agents</div>
+    <div class="spotlight-badge">Flagship App Built With Aurora OS</div>
     <div class="app-preview-grid">
       <div>
-        <h2 style="font-size:2.2rem; font-weight:800; margin-bottom:14px; color:#fff;">
-          🧠 Spotlight: <span style="color:var(--green-glow);">Understanding Humans</span>
+        <h2 style="font-size:2.1rem; font-weight:800; margin-bottom:14px; color:#fff;">
+          🌳 Spotlight: <span style="color:var(--green-glow);">Understanding Humans™</span>
         </h2>
         <p style="color:var(--text-muted); font-size:1.05rem; margin-bottom:20px; line-height:1.65;">
-          A revolutionary platform grounded in neuroscience, psychology, and empathy (<code>www.understandinghumans.app</code>). Designed to decode human emotions, interpersonal dynamics, and social navigation without stigma — and powered natively by all <b>7 ClearPlus Accessibility Agents</b>.
+          Our flagship science-backed emotional fluency ecosystem — teaching a universal language for emotion inside an interactive <b>7-room 3D Treehouse</b> guided by <b>Sol, Luna, and Asteroid</b>, plus companion worlds for <b>Relationships (UH-R)</b> and <b>Pets (UH-Pets)</b>.
         </p>
         <ul style="color:#e2e8f0; margin-bottom:28px; padding-left:20px; font-size:0.98rem; line-height:1.8;">
-          <li><b>Neurodivergent Social Navigation</b>: Translating subtle social nuances and context for ADHD and Autistic minds.</li>
-          <li><b>Empathetic Relationship Guidance</b>: Science-backed conflict mediation and emotional clarity.</li>
-          <li><b>7 Built-In ClearPlus Agents</b>: <code>ClearSay</code> (AAC), <code>ClearSign</code> (Deaf), <code>ClearSite</code> (Blind), <code>ClearCare</code> (Elderly reassurance &amp; scam check), <code>ClearGaze</code> (Eye-tracking &amp; switch access), <code>ClearTouch</code> (Sensory), and <code>ClearFocus</code> (Dyslexia/ADHD Reading Ruler).</li>
+          <li><b>Deep Curriculum &amp; Tools:</b> The 400-term Affective Lexicon™, 670+ guided real-life tools, 10+ interactive skill games, and synthetic Face Lab micro-expression practice.</li>
+          <li><b>Designed for Every Brain:</b> Neurodivergent Breeze &amp; Anchor calm modes, trauma-aware pacing, non-diagnostic language, and 8 universal editions from Kids to Workplace.</li>
+          <li><b>7 Built-In ClearPlus™ Modes:</b> Powered natively by Clara (🌈) across AAC speech cards, Deaf crisis routes, Blind screen reading, Senior scam shield, Eye-Gaze dwell, Sensory relief, and Dyslexia Reading Ruler.</li>
         </ul>
         <div style="display:flex; gap:14px; flex-wrap:wrap;">
-          <a href="understanding-humans.html" class="btn-cta">Learn More About the App</a>
+          <a href="understanding-humans.html" class="btn-cta">Explore Understanding Humans →</a>
           <a href="https://www.understandinghumans.app" target="_blank" rel="noopener noreferrer" class="btn-outline">Visit understandinghumans.app ↗</a>
         </div>
       </div>
-      <div style="background:rgba(5,2,12,0.7); border:1.5px solid var(--border-purple); border-radius:var(--radius-md); padding:28px; text-align:center;">
-        <div style="font-size:3.5rem; margin-bottom:12px;">🌱🤝🌟</div>
-        <h3 style="font-size:1.3rem; font-weight:700; color:var(--purple-bright); margin-bottom:8px;">Science &amp; Empathy Combined</h3>
-        <p style="color:var(--text-muted); font-size:0.92rem; line-height:1.6;">
-          "Understanding Humans empowers you to understand yourself and the people in your life with compassion and factual psychological insights."
+      <div style="background:rgba(5,2,12,0.72); border:1.5px solid var(--border-purple); border-radius:var(--radius-md); padding:28px; text-align:center;">
+        <div style="font-size:3.2rem; margin-bottom:12px;" aria-hidden="true">☀️ 🌙 🪐</div>
+        <h3 style="font-size:1.3rem; font-weight:700; color:var(--purple-bright); margin-bottom:8px;">Sol · Luna · Asteroid</h3>
+        <p style="color:var(--text-muted); font-size:0.94rem; line-height:1.6;">
+          Three distinct guides who coach, listen, and help decode human emotions, healthy boundaries, relationships, and animal behavior without judgment.
         </p>
       </div>
     </div>
   </section>
-  <!-- Section: Made for Everyone Without Labels -->
-  <section class="section-card">
-    <h2 class="section-title">🌟 Made for Everyone Without Labels</h2>
-    <p class="section-subtitle">
-      Most technology forces human beings into rigid boxes. Aurora OS and Understanding Humans were engineered from the ground up to respect individual strengths, cognitive styles, and accessibility needs.
-    </p>
 
-    <div class="grid-3">
-      <div class="feature-box">
-        <span class="icon">📣</span>
-        <h3>Non-Speaking &amp; AAC Communicators (<code>ClearSay</code>)</h3>
-        <p>Tap-to-speak AAC symbol grids, custom emergency phrases, spoken text-to-speech output, and plain-language AI guides.</p>
-      </div>
-      <div class="feature-box">
-        <span class="icon">💬</span>
-        <h3>Deaf &amp; Hard of Hearing (<code>ClearSign</code>)</h3>
-        <p>1-tap no-voice crisis routes (988 SMS, 711 TTY, VRS/ASL video relay), visual captions, and explicit honesty on app boundaries.</p>
-      </div>
-      <div class="feature-box">
-        <span class="icon">👁️</span>
-        <h3>Blind &amp; Low-Vision Users (<code>ClearSite</code>)</h3>
-        <p>Full-screen audio narrator (<code>describeScreen</code>), interactive control listing, and hands-free spoken voice navigation.</p>
-      </div>
-      <div class="feature-box">
-        <span class="icon">🧓</span>
-        <h3>Older Adults &amp; Tech Safety (<code>ClearCare</code>)</h3>
-        <p>Pre-tap button reassurance before clicking, phone/email/text scam scanner, trust guides, and live controls for text size, contrast, button size, and spacing.</p>
-      </div>
-      <div class="feature-box">
-        <span class="icon">👀</span>
-        <h3>Paralysis, Eye-Gaze &amp; Switch (<code>ClearGaze</code>)</h3>
-        <p>Hands-free dwell-to-click countdown ring for eye trackers, top Eye-Bar dock, single-switch auto-scanning, and 48×48dp <code>ClearStep</code> hit targets.</p>
-      </div>
-      <div class="feature-box">
-        <span class="icon">🫧🧠</span>
-        <h3>Sensory Overload &amp; Dyslexia/ADHD (<code>ClearTouch</code> + <code>ClearFocus</code>)</h3>
-        <p>1-tap sensory step-downs for autism/migraines (<code>ClearTouch</code>) plus a movable horizontal Reading Ruler and dyslexia spacing (<code>ClearFocus</code>).</p>
-      </div>
-    </div>
-  </section>
-  <!-- Section: ClearPlus Accessibility Suite & B2B SDK -->
-  <section class="section-card purple-theme">
-    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; margin-bottom:20px;">
+  <!-- Section: Clara & ClearPlus 7 Modes -->
+  <section class="section-card">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; margin-bottom:24px;">
       <div>
-        <h2 class="section-title">♿ Clara (🌈) &amp; Her 7 Stackable ClearPlus Modes (B2B Embeddable SDK)</h2>
-        <p class="section-subtitle">
-          Clara (🌈) is the single ClearPlus Accessibility Specialist AA, operating 7 stackable <code>Clear*</code> modes that tell users inside the app <b>Who It Is For</b> and <b>What It Does</b> — and can be dropped into any existing Flutter, Web, iOS, or Android app in minutes.
+        <h2 class="section-title">♿ Clara (🌈) &amp; ClearPlus™ — 7 Stackable Accessibility Modes</h2>
+        <p class="section-subtitle" style="margin-bottom:0;">
+          Built for every body and every brain without labels. Turn on 1 mode or stack all 7 at the same time — and available for partner companies to embed into existing mobile and web apps.
         </p>
       </div>
-      <a href="clearplus.html" class="btn-outline">View Clara &amp; All 7 Modes + B2B SDK →</a>
+      <a href="clearplus.html" class="btn-outline">Explore All 7 Modes &amp; Partner Licensing →</a>
     </div>
-
     <div class="grid-3">
       <div class="feature-box">
-        <span class="icon">📣</span>
-        <h3>1. ClearSay (Non-Verbal AAC Board)</h3>
-        <p><b>For:</b> Non-speaking, minimally verbal, or situational-mutism users.<br><b>Does:</b> Tap-to-speak AAC symbol board, custom phrases, TTS, and plain-language guides.</p>
+        <span class="icon" aria-hidden="true">📣</span>
+        <h3>1. ClearSay — Non-Speaking AAC</h3>
+        <p>Tap-to-speak communication symbol boards, custom emergency phrases, clear spoken playback, and simple plain-language sentence guides.</p>
       </div>
       <div class="feature-box">
-        <span class="icon">💬</span>
-        <h3>2. ClearSign (Deaf &amp; No-Voice Crisis)</h3>
-        <p><b>For:</b> Deaf, hard-of-hearing, or users who cannot make a voice call.<br><b>Does:</b> 1-tap text, chat, 711 relay, and videophone (VRS/ASL) crisis routes from every screen.</p>
+        <span class="icon" aria-hidden="true">🤟</span>
+        <h3>2. ClearSign — Deaf &amp; No-Voice Access</h3>
+        <p>One-tap non-voice crisis support (text, web chat, 711 relay, ASL videophone), visual captions, and honest captions instead of sound-only features.</p>
       </div>
       <div class="feature-box">
-        <span class="icon">👁️</span>
-        <h3>3. ClearSite (Blind &amp; Voice Control)</h3>
-        <p><b>For:</b> Blind, low-vision, and eyes-free users.<br><b>Does:</b> Reads screens aloud, lists interactive buttons, and runs hands-free spoken commands.</p>
+        <span class="icon" aria-hidden="true">👁️</span>
+        <h3>3. ClearSite — Blind &amp; Voice Control</h3>
+        <p>Narrates every screen aloud, lists interactive buttons clearly, executes hands-free voice commands, and offers multi-channel camera assistance.</p>
       </div>
       <div class="feature-box">
-        <span class="icon">🧓</span>
-        <h3>4. ClearCare (Elderly Reassurance &amp; Scam Shield)</h3>
-        <p><b>For:</b> Older adults, seniors, and cautious tech users.<br><b>Does:</b> Explains buttons before clicking, checks phone calls/emails/texts for scams, and adjusts text size, contrast, button size, and spacing.</p>
+        <span class="icon" aria-hidden="true">🧓</span>
+        <h3>4. ClearCare — Senior Reassurance &amp; Scam Shield</h3>
+        <p>Explains what every button does before you tap it, scans suspicious calls, texts, and emails for scams, and tunes text size, contrast, and spacing.</p>
       </div>
       <div class="feature-box">
-        <span class="icon">👀</span>
-        <h3>5. ClearGaze (Paralysis, Eye-Gaze &amp; Switch)</h3>
-        <p><b>For:</b> Paralyzed users (ALS, spinal cord injury, stroke, CP) using eye trackers or switches.<br><b>Does:</b> Dwell-to-click countdown ring, top Eye-Bar dock, and single-switch auto-scanning + <code>ClearStep</code> 48×48dp targets.</p>
+        <span class="icon" aria-hidden="true">👀</span>
+        <h3>5. ClearGaze — Paralysis &amp; Eye-Tracking</h3>
+        <p>Hands-free dwell-to-click countdown rings, top Eye-Bar navigation, single-switch scanning, and generous easy-to-hit targets across every screen.</p>
       </div>
       <div class="feature-box">
-        <span class="icon">🫧</span>
-        <h3>6. ClearTouch (Sensory Overload &amp; Motion)</h3>
-        <p><b>For:</b> Autistic users, migraine sufferers, and sensory overload.<br><b>Does:</b> Turns down 1 sensory input per tap (motion, colour, density) with instant undo.</p>
+        <span class="icon" aria-hidden="true">🫧</span>
+        <h3>6. ClearTouch — Tremor &amp; Sensory Relief</h3>
+        <p>Filters accidental double-taps from hand tremors and lets you calm motion, soften colors, or simplify screens to plain words with one-tap undo.</p>
       </div>
       <div class="feature-box">
-        <span class="icon">🧠</span>
-        <h3>7. ClearFocus (Dyslexia, ADHD &amp; Reading Ruler)</h3>
-        <p><b>For:</b> Readers with dyslexia, ADHD, brain-fog, or post-concussion fatigue.<br><b>Does:</b> Movable horizontal Reading Ruler spotlight band, wider letter/word/line spacing, and step anchor.</p>
+        <span class="icon" aria-hidden="true">🧠</span>
+        <h3>7. ClearFocus — Dyslexia &amp; ADHD Ruler</h3>
+        <p>Movable horizontal Reading Ruler spotlight bar, comfortable letter/word/line spacing, and a calm "Where Am I &amp; What's Next?" anchor.</p>
       </div>
     </div>
   </section>
-  <!-- Section: The 52 Autonomous Specialist Agents (32 Core + 20 Extended AAs) -->
-  <section class="section-card">
-    <h2 class="section-title">🤖 52 Autonomous Specialists (32 Core + 20 Extended) &amp; ThinkTank Mode</h2>
-    <p class="section-subtitle">
-      You talk to Aurora in one unified chatbox — she delegates and pulls in her 52 autonomous specialists (32 Core + 20 Extended) and 3-Wave ThinkTank Relay Mode directly on your machine.
-    </p>
 
+  <!-- Section: 52 Specialist Team -->
+  <section class="section-card purple-theme">
+    <h2 class="section-title">🤝 52 Autonomous Specialists (32 Core + 20 Extended)</h2>
+    <p class="section-subtitle">
+      You never have to figure out who to ask. Speak naturally in one place, or pick a specialist directly from your studio team.
+    </p>
     <div class="grid-4">
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">💻</div>
-          <div>
-            <div class="agent-name">Devon</div>
-            <div class="agent-role">CodeSense (Lead Code)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Autonomous code inspection, syntax healing, refactoring, and multi-language repair.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🧭</div><div><div class="agent-name">Athena</div><div class="agent-role">Research &amp; ThinkTank Lead</div></div></div>
+        <div class="agent-desc">Citation-backed research, catalog lookups, strategic roadmaps, and 3-Wave ThinkTank roundtables.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">🌐</div>
-          <div>
-            <div class="agent-name">Elena</div>
-            <div class="agent-role">WebDev (Frontend &amp; Sites)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Responsive web design, HTML/CSS/JS orchestration, and live portal deployment.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🎨</div><div><div class="agent-name">Sienna</div><div class="agent-role">Graphic &amp; Brand Designer</div></div></div>
+        <div class="agent-desc">Room themes, cohesive palettes, custom artwork, product styling, and 3D model rebuilding.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">📊</div>
-          <div>
-            <div class="agent-name">Maya</div>
-            <div class="agent-role">DataSci (Data &amp; ML Analytics)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Data modeling, SQLite integrity, telemetry auditing, and statistical synthesis.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🎬</div><div><div class="agent-name">Director</div><div class="agent-role">Animator &amp; Character Lead</div></div></div>
+        <div class="agent-desc">Custom character rigs, poses, facial expressions, room staging, and interactive character movement.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">👁️</div>
-          <div>
-            <div class="agent-name">Iris</div>
-            <div class="agent-role">ClearSite (Vision &amp; Blind Access)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Screen narration, OCR reading, ARIA landmark verification, and WCAG 2.2 AAA contrast.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🏛️</div><div><div class="agent-name">Architect</div><div class="agent-role">Spaces &amp; System Design</div></div></div>
+        <div class="agent-desc">3D room layouts, walls, windows, lighting ambiance, and structured multi-room scene plans.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">✨</div>
-          <div>
-            <div class="agent-name">Vesper</div>
-            <div class="agent-role">UXDesigner (UX &amp; Ergonomics)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Wireframes, Fitts/Hick cognitive ergonomics, and Jakob Nielsen usability heuristic audits.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">✨</div><div><div class="agent-name">Vesper</div><div class="agent-role">UX &amp; Flow Designer</div></div></div>
+        <div class="agent-desc">Clarity-first layouts, button placement, reduced cognitive load, and intuitive guided experiences.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">🎵</div>
-          <div>
-            <div class="agent-name">Leo</div>
-            <div class="agent-role">MixFlix (Audio/Video Mastering)</div>
-          </div>
-        </div>
-        <div class="agent-desc">FFmpeg EBU R128 loudness mastering, WebAudio soundscapes, captions, and voice clarity.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🌈</div><div><div class="agent-name">Clara</div><div class="agent-role">Accessibility Specialist</div></div></div>
+        <div class="agent-desc">Runs all 7 stackable ClearPlus modes so every app, site, and game welcomes every user.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">🧭</div>
-          <div>
-            <div class="agent-name">Athena</div>
-            <div class="agent-role">Strategist (Research &amp; ThinkTank)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Citation-backed deep research, 3-Wave ThinkTank feasibility, and PERT/RICE roadmaps.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🎮</div><div><div class="agent-name">Grace</div><div class="agent-role">Games &amp; Interactive Play</div></div></div>
+        <div class="agent-desc">Playable skill challenges, educational scenarios, interactive feedback loops, and micro-games.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">🏗️</div>
-          <div>
-            <div class="agent-name">Marcus</div>
-            <div class="agent-role">BuilderBob (Architecture)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Full-stack app scaffolding, workflow automation, and tool building.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">📣</div><div><div class="agent-name">Brand &amp; Quill</div><div class="agent-role">Marketing &amp; Story</div></div></div>
+        <div class="agent-desc">Clear everyday copy, product storytelling, launch campaigns, and brand consistency.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">🛡️</div>
-          <div>
-            <div class="agent-name">Sam</div>
-            <div class="agent-role">SecuritySam (Immunity)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Security auditing, permission control, SAST checks, and system hardening.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🛡️</div><div><div class="agent-name">Sam</div><div class="agent-role">Privacy &amp; Safety Guardian</div></div></div>
+        <div class="agent-desc">Security verification, privacy enforcement, local vault protection, and quality gatekeeping.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">🎮</div>
-          <div>
-            <div class="agent-name">Grace</div>
-            <div class="agent-role">GameGirl (Physics &amp; Play)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Game engines, interactive simulations, physics sandboxes, and game mechanics.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🌐</div><div><div class="agent-name">Elena &amp; Devon</div><div class="agent-role">Web &amp; App Builders</div></div></div>
+        <div class="agent-desc">Full app and website assembly, responsive previews, and reliable multi-device publishing.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">📦</div>
-          <div>
-            <div class="agent-name">Pete</div>
-            <div class="agent-role">PackageManager (Deps)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Hardware tooling, Python/Node package installation, and environment isolation.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🎵</div><div><div class="agent-name">Leo</div><div class="agent-role">Audio &amp; Media Studio</div></div></div>
+        <div class="agent-desc">Voice clarity, calming soundscapes, balanced sound effects, and media synchronization.</div>
       </div>
-
       <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">✍️</div>
-          <div>
-            <div class="agent-name">Quill</div>
-            <div class="agent-role">WriterBot (Copy &amp; Docs)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Technical charters, narrative documentation, creative prose, and copy.</div>
-      </div>
-
-      <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">🍳</div>
-          <div>
-            <div class="agent-name">Chef</div>
-            <div class="agent-role">ChefBot (Culinary &amp; Diet)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Nutritional planning, pantry tracking, recipe formulation, and dietary balance.</div>
-      </div>
-
-      <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">💪</div>
-          <div>
-            <div class="agent-name">Coach</div>
-            <div class="agent-role">HealthBot (Fitness)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Workout generation, physical wellness routines, and habit tracking.</div>
-      </div>
-
-      <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">💰</div>
-          <div>
-            <div class="agent-name">Ledger</div>
-            <div class="agent-role">FinanceBot (Budget)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Budget modeling, expense tracking, invoice generation, and resource planning.</div>
-      </div>
-
-      <div class="agent-card">
-        <div class="agent-header">
-          <div class="agent-emoji">🤝</div>
-          <div>
-            <div class="agent-name">Bridge</div>
-            <div class="agent-role">RelationshipBot (Empathy)</div>
-          </div>
-        </div>
-        <div class="agent-desc">Interpersonal communication advice, mediation strategies, and social decoding.</div>
+        <div class="agent-header"><div class="agent-emoji" aria-hidden="true">🤝</div><div><div class="agent-name">Everyday Team</div><div class="agent-role">Coach · Chef · Ledger · Bridge</div></div></div>
+        <div class="agent-desc">Daily wellness routines, nutrition &amp; pantry planning, budgeting, and empathy-first guidance.</div>
       </div>
     </div>
   </section>
 
   <!-- Sign Up Section -->
   <section id="signup" class="signup-box">
-    <div style="font-size:2.5rem; margin-bottom:12px;">💌</div>
-    <h2 style="font-size:2rem; font-weight:800; margin-bottom:12px; color:#fff;">Join the Early Access &amp; ClearPlus SDK List</h2>
+    <div style="font-size:2.4rem; margin-bottom:12px;" aria-hidden="true">💌</div>
+    <h2 style="font-size:2rem; font-weight:800; margin-bottom:12px; color:#fff;">Join the Early Access &amp; ClearPlus Partner List</h2>
     <p style="color:var(--text-muted); font-size:1rem; line-height:1.6;">
-      Aurora OS, Understanding Humans, and the 7-Agent ClearPlus SDK are in active development. Sign up with your email to receive developmental updates, early access invites, or B2B SDK licensing details.
+      Aurora OS, Aurora Unified Studio, Understanding Humans™, and ClearPlus™ are built independently and privacy-first. Sign up for early access invites or partner licensing updates.
     </p>
-    <form id="signup-form" class="form-group" name="early-access" method="POST" data-netlify="true"><input type="hidden" name="form-name" value="early-access">
+    <form id="signup-form" class="form-group" name="early-access" method="POST" data-netlify="true">
+      <input type="hidden" name="form-name" value="early-access">
       <input type="email" name="email" class="form-input" aria-label="Email address" placeholder="Enter your email address..." required>
       <button type="submit" class="btn-cta">Sign Up</button>
     </form>
     <div id="success-msg" role="status" aria-live="polite" style="display:none; color:var(--green-glow); font-weight:700; margin-bottom:14px;">✓ Thank you for signing up! We will reach out with early access updates.</div>
-    <div style="font-size:0.82rem; color:#64748b;">Zero spam. 100% privacy. Unsubscribe at any time.</div>
+    <div style="font-size:0.85rem; color:#94a3b8;">Zero spam. 100% privacy. Unsubscribe at any time.</div>
   </section>
 </main>
 
@@ -385,12 +304,12 @@
   <div class="footer-links">
     <a href="index.html">Home</a>
     <a href="about.html">About Aurora</a>
-    <a href="clearplus.html">ClearPlus (7 Modes &amp; SDK)</a>
+    <a href="clearplus.html">ClearPlus (7 Modes)</a>
     <a href="clearsay.html">ClearSay AAC</a>
     <a href="understanding-humans.html">Understanding Humans</a>
     <a href="https://www.understandinghumans.app" target="_blank" rel="noopener noreferrer">understandinghumans.app ↗</a>
   </div>
-  <p>© 2026 Aurora OS (<code>www.aurora-system.ca</code>) &amp; Understanding Humans (<code>www.understandinghumans.app</code>). Built for everyone without labels.</p>
+  <p>© 2026 Aurora OS (www.aurora-system.ca) &amp; Understanding Humans™ (www.understandinghumans.app). Built for everyone without labels.</p>
 </footer>
 <script src="script.js"></script>
 </body>

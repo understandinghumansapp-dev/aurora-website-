@@ -3,158 +3,129 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>About Aurora OS — What It Is, Who It's For &amp; the ClearPlus 7-Mode Suite</title>
-<meta name="description" content="Discover what Aurora OS is, who it is built for, how its 52 autonomous specialist agents (32 Core + 20 Extended) and ThinkTank Mode work, and how Clara &amp; the 7 ClearPlus accessibility pillars (8 modes) power Understanding Humans and third-party apps.">
-<meta property="og:title" content="About Aurora OS — What It Is, Who It's For &amp; the ClearPlus 7-Pillar Suite">
-<meta property="og:description" content="Discover what Aurora OS is, how its 52 autonomous specialist agents (32 Core + 20 Extended) and ThinkTank Mode work, and how Clara &amp; the 7 ClearPlus accessibility pillars (8 modes) power Understanding Humans and third-party apps.">
+<title>About Aurora OS — What She Features, How She Works &amp; Who She Is Built For</title>
+<meta name="description" content="Learn what Aurora OS is, everything she can build and manage with you inside the Unified Studio and everyday companion apps, and how 52 autonomous specialists and ClearPlus keep technology human-first and local.">
+<meta property="og:title" content="About Aurora OS — Private Autonomous Operating System &amp; Studio">
+<meta property="og:description" content="52 specialists, 3-Wave ThinkTank roundtables, Aurora Unified 3D &amp; Creative Studio, 99 living cognitive systems, everyday companion tools, and ClearPlus 7-mode accessibility.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.aurora-system.ca/about.html">
 <link rel="canonical" href="https://www.aurora-system.ca/about.html">
+<link rel="stylesheet" href="aurora_site.css">
 <style>
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  :root {
-    --bg-dark: #05020c;
-    --bg-surface: #0d061c;
-    --bg-card: rgba(23, 11, 46, 0.75);
-    --purple-glow: #a855f7;
-    --purple-bright: #c084fc;
-    --green-glow: #00ff88;
-    --cyan-glow: #00f0ff;
-    --text-main: #f8fafc;
-    --text-muted: #94a3b8;
-    --border-glow: rgba(0, 255, 136, 0.35);
-    --border-purple: rgba(168, 85, 247, 0.4);
-    --radius-lg: 20px;
-    --radius-md: 14px;
-    --radius-sm: 8px;
-  }
-  body {
-    background-color: var(--bg-dark);
-    color: var(--text-main);
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    line-height: 1.7;
-    min-height: 100vh;
-    overflow-x: hidden;
-  }
-  .aurora-bg {
-    position: fixed; inset: 0; pointer-events: none; z-index: 0; overflow: hidden;
-  }
-  .aurora-ribbon {
-    position: absolute; width: 160%; height: 60%; left: -30%; top: -10%;
-    border-radius: 50%; filter: blur(65px); mix-blend-mode: screen; opacity: 0.55;
-    background: radial-gradient(circle, rgba(0,255,136,0.5) 0%, rgba(168,85,247,0.4) 50%, transparent 100%);
-    animation: wave 18s ease-in-out infinite alternate;
-  }
-  @keyframes wave {
-    0% { transform: scale(1) translate(0, 0); }
-    100% { transform: scale(1.08) translate(3%, 4%); }
-  }
-  header {
-    position: sticky; top: 0; z-index: 100; backdrop-filter: blur(16px);
-    background: rgba(5, 2, 12, 0.75); border-bottom: 1px solid var(--border-purple);
-  }
-  .nav-container {
-    max-width: 1240px; margin: 0 auto; padding: 16px 24px; display: flex;
-    align-items: center; justify-content: space-between;
-  }
-  .brand-logo { text-decoration: none; font-weight: 800; font-size: 1.35rem; display: flex; align-items: center; gap: 8px; color: #fff; }
-  .brand-name { background: linear-gradient(135deg, #00ff88, #00f0ff, #c084fc); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-  .nav-links { display: flex; gap: 24px; list-style: none; }
-  .nav-links a { color: var(--text-muted); text-decoration: none; font-weight: 600; font-size: 0.95rem; }
-  .nav-links a:hover, .nav-links a.active { color: #fff; text-shadow: 0 0 12px var(--green-glow); }
-  .btn-cta {
-    background: linear-gradient(135deg, var(--green-glow), var(--cyan-glow)); color: #03030a;
-    font-weight: 800; padding: 10px 22px; border-radius: var(--radius-sm); text-decoration: none;
-    font-size: 0.92rem; display: inline-block;
-  }
-  main {
-    position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; padding: 50px 24px 80px;
-  }
-  .content-card {
-    background: var(--bg-card); border: 1.5px solid var(--border-glow); border-radius: var(--radius-lg);
-    padding: 40px; margin-bottom: 40px; backdrop-filter: blur(12px); box-shadow: 0 10px 40px rgba(0,0,0,0.6);
-  }
-  h1 { font-size: 3rem; font-weight: 900; margin-bottom: 20px; line-height: 1.2; }
-  h2 { font-size: 1.8rem; font-weight: 800; color: var(--green-glow); margin-bottom: 16px; }
-  p { color: #cbd5e1; font-size: 1.05rem; margin-bottom: 20px; }
-  ul { padding-left: 24px; margin-bottom: 24px; color: #cbd5e1; font-size: 1rem; }
-  li { margin-bottom: 10px; }
-  footer {
-    border-top: 1px solid var(--border-purple); background: rgba(3, 1, 8, 0.9);
-    padding: 40px 24px; text-align: center; color: var(--text-muted); font-size: 0.9rem;
-  }
-  .footer-links { display: flex; justify-content: center; gap: 24px; margin-bottom: 20px; flex-wrap: wrap; }
-  .footer-links a { color: var(--text-muted); text-decoration: none; }
-  .footer-links a:hover { color: var(--green-glow); }
+  a:focus-visible, button:focus-visible { outline: 3px solid #00f0ff; outline-offset: 3px; }
+  .nav-links { flex-wrap: wrap; gap: 18px; }
+  .nav-links a, .footer-links a, .btn-cta, .btn-outline { min-height: 44px; display: inline-flex; align-items: center; }
+  .about-list { padding-left: 22px; color: #e2e8f0; font-size: 1.02rem; line-height: 1.85; }
+  .about-list li { margin-bottom: 10px; }
+  @media (max-width: 760px) { .nav-container { flex-wrap: wrap; gap: 12px; } }
 </style>
 </head>
 <body>
 
-<div class="aurora-bg"><div class="aurora-ribbon"></div></div>
+<div class="aurora-bg" aria-hidden="true">
+  <div class="stars-layer"></div>
+  <div class="aurora-ribbon ribbon-1"></div>
+  <div class="aurora-ribbon ribbon-2"></div>
+</div>
 
 <header>
   <div class="nav-container">
-    <a href="index.html" class="brand-logo"><span>◈</span><span class="brand-name">AURORA OS</span></a>
-    <ul class="nav-links">
-      <li><a href="index.html">Home</a></li>
-      <li><a href="about.html" class="active">What Is Aurora?</a></li>
-      <li><a href="clearplus.html">ClearPlus (7 Modes &amp; SDK)</a></li>
-      <li><a href="understanding-humans.html">Understanding Humans</a></li>
-      <li><a href="index.html#signup" class="btn-cta">Early Access</a></li>
-    </ul>
+    <a href="index.html" class="brand-logo">
+      <span class="logo-icon" aria-hidden="true">◈</span>
+      <span class="brand-name">AURORA OS</span>
+    </a>
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">What Is Aurora?</a></li>
+        <li><a href="clearplus.html">ClearPlus (7 Modes)</a></li>
+        <li><a href="understanding-humans.html">Understanding Humans</a></li>
+        <li><a href="index.html#signup" class="btn-cta">Early Access</a></li>
+      </ul>
+    </nav>
   </div>
 </header>
 
-<main>
-  <div class="content-card">
-    <h1>What Is <span style="color:var(--green-glow);">Aurora OS</span>?</h1>
-    <p>
-      Aurora OS is an intelligent, autonomous operating system built to be a genuine companion to human beings. Rather than acting as a static set of folders and generic apps, Aurora is an active operating environment that runs entirely on your local machine, learns your workflow, and coordinates a team of <b>52 specialist agents (32 Core + 20 Extended)</b>, <b>ThinkTank Mode</b>, and the <b>ClearPlus 7-pillar / 8-mode accessibility suite (led by Clara AA)</b> to execute real work on your behalf.
+<main style="max-width:1060px;">
+  <section class="section-card">
+    <h1 style="font-size:2.8rem; font-weight:900; line-height:1.2; margin-bottom:18px;">
+      What Is <span style="color:var(--green-glow);">Aurora OS</span>?
+    </h1>
+    <p style="color:#e2e8f0; font-size:1.1rem; line-height:1.75; margin-bottom:16px;">
+      Aurora OS is a private, local-first companion operating system created to work beside real people and independent creators — without forcing anyone to learn technical commands or hand personal data over to cloud servers.
     </p>
-  </div>
-
-  <div class="content-card">
-    <h2>🎯 Who Is Aurora &amp; ClearPlus Built For?</h2>
-    <p><b>Aurora and the 7 stackable ClearPlus modes (powered by Clara 🌈) are built for everyone — without labels, barriers, or patronizing interfaces:</b></p>
-    <ul>
-      <li><b>1. <code>ClearSay</code> (📣 Non-Speaking &amp; AAC Users)</b>: Tap-to-speak AAC symbol board, custom emergency phrases, text-to-speech, and plain-language AI guides.</li>
-      <li><b>2. <code>ClearSign</code> (💬 Deaf &amp; Hard-of-Hearing Users)</b>: 1-tap no-voice crisis routes (988 SMS, 711 TTY, VRS/ASL video relay) and explicit honesty about app limits.</li>
-      <li><b>3. <code>ClearSite</code> (👁 Blind &amp; Low-Vision Users)</b>: Full-screen audio narrator, interactive control list, and hands-free spoken voice navigation.</li>
-      <li><b>4. <code>ClearCare</code> (🧓 Older Adults &amp; Cautious Tech Users)</b>: Pre-tap button reassurance before clicking, phone/email/text scam shield, trust guides, and live sliders for text size, contrast, button size, and spacing.</li>
-      <li><b>5. <code>ClearGaze</code> (👀 Paralyzed, Eye-Tracking &amp; Switch Users)</b>: Hands-free dwell-to-click countdown ring, top Eye-Bar dock, single-switch auto-scanning, and <code>ClearStep</code> 48×48dp hit targets.</li>
-      <li><b>6. <code>ClearTouch</code> (🫧 Sensory Overload, Tremors &amp; Migraines)</b>: Filters micro-tremors and turns down 1 sensory input per tap (motion, colour, density) with instant undo and OS preference matching.</li>
-      <li><b>7. <code>ClearFocus</code> (🧠 Dyslexia, ADHD &amp; Brain-Fog)</b>: Movable horizontal Reading Ruler spotlight band, wider letter/word/line spacing, and step-by-step task anchor.</li>
-    </ul>
-  </div>
-
-  <div class="content-card">
-    <h2>⚡ What Does Aurora Do?</h2>
-    <p>
-      Unlike conventional virtual assistants that simply regurgitate internet searches or require manual programming, Aurora's 52 specialist agents (32 Core + 20 Extended) have real hands on your local machine:
+    <p style="color:var(--text-muted); font-size:1.02rem; line-height:1.7;">
+      Instead of juggling dozens of disconnected tools, one plain-English conversation connects you to <b>52 autonomous specialist agents (32 Core + 20 Extended)</b>, <b>99 integrated cognitive systems</b>, the <b>Aurora Unified Studio</b>, a full suite of everyday life and focus apps, and <b>Clara (🌈) with her 7 ClearPlus accessibility modes</b>.
     </p>
-    <ul>
-      <li><b>Autonomous Execution</b>: Scaffolds apps, edits files, fixes code errors, models finances, tracks recipes, and manages packages across 52 specialist agents (32 Core + 20 Extended) and ThinkTank multi-agent roundtable mode.</li>
-      <li><b>Total Privacy &amp; Local Ownership</b>: Your thoughts, files, conversations, and health logs remain 100% on your device. Zero cloud surveillance.</li>
-      <li><b>ClearPlus 7-Mode SDK for Third-Party Apps</b>: Every <code>Clear*</code> mode displays a self-describing identity card (<i>Who It's For</i> + <i>What Clara Does</i>) and can be licensed by other app companies to drop into already-made apps.</li>
-      <li><b>Multi-AI Collaboration</b>: Enables live collaborative rooms where you, Aurora, Google Gemini, and specialist agents work together in harmony.</li>
-    </ul>
-    <div style="text-align:center; margin-top:30px;">
-      <a href="clearplus.html" class="btn-cta">Explore All 7 ClearPlus Modes →</a>
+  </section>
+
+  <section class="section-card purple-theme">
+    <h2 class="section-title" style="color:var(--green-glow);">⚡ Everything Aurora Features &amp; Can Do</h2>
+    <div class="grid-3">
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🎬</span>
+        <h3>Unified 3D &amp; Creative Studio</h3>
+        <p>Build 3D rooms and worlds, place real artist-modeled or AI-sculpted 3D furniture and characters, paint textures, compose soundtracks, test playable games, preview websites live, and publish finished scenes into real apps.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🧠</span>
+        <h3>3-Wave ThinkTank Roundtables</h3>
+        <p>For big ideas or tricky problems, Aurora calls a roundtable where multiple specialists examine angles, stress-test assumptions, and review each other's work before reporting back to you.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🔬</span>
+        <h3>Self-Checking &amp; Honest Calibration</h3>
+        <p>Aurora tracks her own system health, verifies changes rather than blindly assuming they worked, tells you clearly when she isn't sure, and automatically fixes broken workspace states.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">📅</span>
+        <h3>Everyday Life &amp; Focus Toolkit</h3>
+        <p>Comes with Calendar, Task Manager, Notes, Voice Notes, Private Journal, Reminders, Paint &amp; Whiteboard, Media Center, File Organizer, Weather, and an ND-friendly Command Center.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">🔐</span>
+        <h3>Encrypted Local Ownership</h3>
+        <p>Your creative assets, notes, journals, and family tools remain stored on your own machine with encrypted personal vault support, automatic safe backups, and zero cloud surveillance.</p>
+      </div>
+      <div class="feature-box">
+        <span class="icon" aria-hidden="true">♿</span>
+        <h3>ClearPlus 7-Mode Accessibility</h3>
+        <p>Every surface welcomes AAC communicators, Deaf &amp; hard-of-hearing users, Blind &amp; low-vision users, older adults, eye-gaze or switch users, sensory-sensitive minds, and dyslexia/ADHD readers.</p>
+      </div>
     </div>
-  </div>
+  </section>
+
+  <section class="section-card">
+    <h2 class="section-title" style="color:var(--green-glow);">🎯 Who Aurora &amp; ClearPlus Are Built For</h2>
+    <p class="section-subtitle">
+      Technology should adapt to humans — never force humans to fit rigid labels.
+    </p>
+    <ul class="about-list">
+      <li><b>Creators &amp; Solo Builders:</b> Design 3D worlds, branded visuals, audio, websites, and full apps from one unified studio with specialist helpers on call.</li>
+      <li><b>Neurodivergent Minds (ADHD, Autism, Dyslexia, Sensory Overload):</b> Breeze calm tools, Reading Ruler focus bands, one-tap sensory step-downs, and step-by-step guided walkthroughs.</li>
+      <li><b>Non-Speaking &amp; AAC Communicators (ClearSay):</b> Always-reachable symbol boards, emergency phrases, and plain-language spoken communication.</li>
+      <li><b>Deaf, Hard-of-Hearing &amp; Blind Users (ClearSign &amp; ClearSite):</b> One-tap no-voice crisis channels, visual captions, full-screen narration, voice navigation, and camera reading helpers.</li>
+      <li><b>Older Adults &amp; Cautious Users (ClearCare):</b> Friendly explanations of what any button does before clicking it, built-in scam protection, and comfortable size and contrast sliders.</li>
+      <li><b>Paralysis, Eye-Gaze, Switch &amp; Tremor Users (ClearGaze &amp; ClearTouch):</b> Dwell-to-click eye-gaze controls, single-switch scanning, large easy-to-hit targets, and tremor stabilization.</li>
+    </ul>
+    <div style="display:flex; gap:14px; flex-wrap:wrap; margin-top:26px;">
+      <a href="clearplus.html" class="btn-cta">Explore All 7 ClearPlus Modes →</a>
+      <a href="understanding-humans.html" class="btn-outline">See Understanding Humans Showcase →</a>
+    </div>
+  </section>
 </main>
 
 <footer>
   <div class="footer-links">
     <a href="index.html">Home</a>
     <a href="about.html">About Aurora</a>
-    <a href="clearplus.html">ClearPlus (7 Modes &amp; SDK)</a>
+    <a href="clearplus.html">ClearPlus (7 Modes)</a>
     <a href="clearsay.html">ClearSay AAC</a>
     <a href="understanding-humans.html">Understanding Humans</a>
     <a href="https://www.understandinghumans.app" target="_blank" rel="noopener noreferrer">understandinghumans.app ↗</a>
   </div>
-  <p>© 2026 Aurora OS (<code>www.aurora-system.ca</code>) &amp; Understanding Humans (<code>www.understandinghumans.app</code>). Built for everyone without labels.</p>
+  <p>© 2026 Aurora OS (www.aurora-system.ca) &amp; Understanding Humans™ (www.understandinghumans.app). Built for everyone without labels.</p>
 </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
